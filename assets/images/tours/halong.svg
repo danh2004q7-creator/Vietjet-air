@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="60%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky3)"/>
+  <ellipse cx="140" cy="85" rx="58" ry="20" fill="#ffffff" opacity="0.8"/>
+  <ellipse cx="450" cy="110" rx="70" ry="22" fill="#ffffff" opacity="0.7"/>
+  <!-- Limestone karsts -->
+  <path d="M40 270 L95 140 L145 170 L185 115 L245 270 Z" fill="#0f766e"/>
+  <path d="M220 270 L285 150 L335 190 L385 130 L450 270 Z" fill="#115e59"/>
+  <path d="M410 270 L470 165 L525 145 L580 270 Z" fill="#134e4a"/>
+  <!-- Water -->
+  <rect y="265" width="600" height="135" fill="#0284c7"/>
+  <!-- Cruise boat -->
+  <path d="M250 305 L360 305 L345 328 L265 328 Z" fill="#ffffff"/>
+  <rect x="275" y="285" width="60" height="20" rx="3" fill="#f8fafc"/>
+  <rect x="285" y="290" width="12" height="8" fill="#006494"/>
+  <rect x="303" y="290" width="12" height="8" fill="#006494"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.92">VỊNH HẠ LONG • DU THUYỀN 5 SAO</text>
+</svg>

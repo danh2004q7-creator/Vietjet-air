@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" width="180" height="60">
+  <rect width="180" height="60" rx="8" fill="#ffffff"/>
+  <g transform="translate(12, 13)">
+    <rect width="34" height="34" rx="8" fill="#e11d48"/>
+    <path d="M7 22 L15 11 L19 18 L27 11 L21 25 Z" fill="#facc15"/>
+  </g>
+  <text x="54" y="31" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" font-style="italic" fill="#e11d48">VietJet</text>
+  <text x="112" y="31" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ca8a04">Air</text>
+  <text x="54" y="45" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748b">Bay là thích ngay</text>
+</svg>

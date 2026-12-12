@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" width="180" height="60">
+  <rect width="180" height="60" rx="8" fill="#ffffff"/>
+  <g transform="translate(12, 12)">
+    <rect width="36" height="36" rx="8" fill="#0f3d91"/>
+    <path d="M8 26 L21 10 L29 10 L17 26 Z" fill="#38bdf8"/>
+    <path d="M17 26 L25 16 L30 16 L22 26 Z" fill="#ffffff"/>
+  </g>
+  <text x="56" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="900" fill="#0f3d91" letter-spacing="2">ANA</text>
+  <text x="56" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#475569">All Nippon Airways</text>
+</svg>

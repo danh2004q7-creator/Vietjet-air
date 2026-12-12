@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="65%" stop-color="#006494"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="285" fill="url(#sky7)"/>
+  <!-- Marina Bay Sands style skyline -->
+  <rect x="210" y="120" width="38" height="165" fill="#1e293b"/>
+  <rect x="270" y="120" width="38" height="165" fill="#1e293b"/>
+  <rect x="330" y="120" width="38" height="165" fill="#1e293b"/>
+  <path d="M190 118 Q290 102 415 112 L405 126 L195 126 Z" fill="#f8fafc"/>
+  <!-- Other towers -->
+  <rect x="90" y="155" width="42" height="130" fill="#334155"/>
+  <rect x="145" y="175" width="35" height="110" fill="#475569"/>
+  <rect x="440" y="145" width="45" height="140" fill="#334155"/>
+  <rect x="500" y="168" width="38" height="117" fill="#1e293b"/>
+  <!-- Bay water -->
+  <rect y="285" width="600" height="115" fill="#0369a1"/>
+  <path d="M200 315 H380 M220 335 H360" stroke="#7dd3fc" stroke-width="3" opacity="0.5"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.92">SINGAPORE • ĐẢO QUỐC SƯ TỬ</text>
+</svg>

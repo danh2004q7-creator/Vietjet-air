@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ Hàng Của Tôi — Vietnam Airlines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 class="page-banner__title">Giỏ Hàng &amp; Xác Nhận Đặt Chỗ</h1>
+        <p class="page-banner__desc">Quản lý vé máy bay và tour du lịch bạn đã lựa chọn.</p>
+      </div>
+    </section>
+
+    <div class="container" id="cart-page-root"></div>
+  </main>
+
+  <!-- Booking Confirmation Modal -->
+  <div id="booking-success-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-booking-title">
+    <div class="modal-box">
+      <div style="width:60px;height:60px;margin:0 auto 14px;border-radius:999px;background:var(--color-success-light);color:var(--color-success);display:grid;place-items:center;font-size:1.8rem;font-weight:800;">
+        ✓
+      </div>
+      <h2 id="modal-booking-title" style="font-size:1.4rem;font-weight:800;margin-bottom:8px;">Đặt Chỗ Thành Công!</h2>
+      <p style="color:var(--color-text-muted);margin-bottom:14px;">
+        Cảm ơn <strong id="modal-customer-name"></strong> đã tin tưởng đặt dịch vụ tại Vietnam Airlines.
+      </p>
+      <div style="padding:12px;background:var(--color-primary-soft);border:1px solid var(--color-primary-light);border-radius:var(--radius-sm);margin-bottom:18px;">
+        <div style="font-size:0.82rem;color:var(--color-text-light);">Mã đặt chỗ của bạn</div>
+        <div id="modal-booking-code" style="font-size:1.35rem;font-weight:800;color:var(--color-primary);letter-spacing:1px;"></div>
+      </div>
+      <a href="index.html" class="btn btn--primary btn--block btn--lg">Quay về Trang chủ</a>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/utils/format.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/state/cart.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/pages/cart.js"></script>
+</body>
+</html>

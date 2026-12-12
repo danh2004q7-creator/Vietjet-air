@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky10" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="230" fill="url(#sky10)"/>
+  <path d="M0 230 Q120 155 250 205 Q380 140 500 205 L600 185 L600 230 Z" fill="#047857"/>
+  <rect y="230" width="600" height="170" fill="#0891b2"/>
+  <path d="M0 335 Q250 295 600 340 L600 400 L0 400 Z" fill="#fef3c7"/>
+  <circle cx="490" cy="82" r="30" fill="#fde047"/>
+  <text x="28" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#006494">CÔN ĐẢO • THIÊN ĐƯỜNG BIỂN</text>
+</svg>

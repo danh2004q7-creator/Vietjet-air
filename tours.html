@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Du Lịch Trọn Gói — Vietnam Airlines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1 class="page-banner__title">Tour Du Lịch Trọn Gói</h1>
+        <p class="page-banner__desc">Khám phá các gói tour bay cùng những hãng hàng không uy tín, lịch trình chuẩn chỉnh và giá ưu đãi.</p>
+      </div>
+    </section>
+
+    <div class="container listing-layout">
+      <!-- Left Sidebar Filters -->
+      <aside aria-label="Bộ lọc tour du lịch">
+        <button type="button" id="toggle-tour-filters" class="btn btn--outline btn--block mobile-filter-toggle" style="margin-bottom: 12px;">
+          ☰ Bộ lọc tour du lịch
+        </button>
+
+        <div id="tour-filter-sidebar" class="filter-sidebar">
+          <div class="filter-sidebar__header">
+            <h2 class="filter-sidebar__title">Bộ lọc Tour</h2>
+            <button type="button" id="reset-tour-filters" class="filter-reset-btn">Xóa bộ lọc</button>
+          </div>
+
+          <!-- Sort Price -->
+          <div class="filter-group">
+            <h3 class="filter-group__title">Sắp xếp giá tour</h3>
+            <select id="filter-tour-sort" class="filter-select" aria-label="Sắp xếp giá tour">
+              <option value="default">Mặc định</option>
+              <option value="price-asc">Giá tour tăng dần</option>
+              <option value="price-desc">Giá tour giảm dần</option>
+            </select>
+          </div>
+
+          <!-- Airlines -->
+          <div class="filter-group">
+            <h3 class="filter-group__title">Các hãng hàng không</h3>
+            <div id="tour-filter-airlines" class="filter-options"></div>
+          </div>
+
+          <!-- Departure Time -->
+          <div class="filter-group">
+            <h3 class="filter-group__title">Thời gian cất cánh (giờ)</h3>
+            <div class="filter-options">
+              <label class="filter-option">
+                <input type="checkbox" name="tourTime" value="00-06">
+                <span>Sáng sớm (00:00 – 06:00)</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="tourTime" value="06-12">
+                <span>Buổi sáng (06:00 – 12:00)</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="tourTime" value="12-18">
+                <span>Buổi chiều (12:00 – 18:00)</span>
+              </label>
+              <label class="filter-option">
+                <input type="checkbox" name="tourTime" value="18-24">
+                <span>Buổi tối (18:00 – 24:00)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Tours List -->
+      <section aria-label="Danh sách tour du lịch">
+        <div class="listing-toolbar">
+          <div class="listing-count" id="tours-count">Đang tải tour du lịch...</div>
+        </div>
+        <div id="tours-list" class="tours-grid-listing"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data/airlines.js"></script>
+  <script src="js/data/tours.js"></script>
+  <script src="js/utils/format.js"></script>
+  <script src="js/utils/storage.js"></script>
+  <script src="js/utils/url.js"></script>
+  <script src="js/state/cart.js"></script>
+  <script src="js/components/navbar.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/pages/tours.js"></script>
+</body>
+</html>

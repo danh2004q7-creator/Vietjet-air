@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky6)"/>
+  <!-- Mountains -->
+  <polygon points="0,280 150,95 310,280" fill="#1e3a8a" opacity="0.7"/>
+  <polygon points="180,280 380,75 590,280" fill="#0f766e" opacity="0.8"/>
+  <!-- Mist -->
+  <ellipse cx="300" cy="210" rx="280" ry="26" fill="#ffffff" opacity="0.45"/>
+  <!-- Terraced rice fields -->
+  <path d="M0 265 Q160 235 320 275 T600 260 L600 400 L0 400 Z" fill="#15803d"/>
+  <path d="M0 300 Q180 270 360 305 T600 295 L600 400 L0 400 Z" fill="#22c55e"/>
+  <path d="M0 338 Q200 315 390 345 T600 335 L600 400 L0 400 Z" fill="#84cc16"/>
+  <text x="28" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#064e3b">SAPA • ĐỈNH FANSIPAN</text>
+</svg>

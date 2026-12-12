@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="sea5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#006494"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="230" fill="url(#sky5)"/>
+  <circle cx="120" cy="80" r="34" fill="#fde047"/>
+  <path d="M350 230 Q430 155 510 205 L600 185 L600 230 Z" fill="#0f766e"/>
+  <rect y="230" width="600" height="170" fill="url(#sea5)"/>
+  <!-- Sandy beach curve -->
+  <path d="M0 320 Q180 285 330 345 L600 360 L600 400 L0 400 Z" fill="#fef3c7"/>
+  <!-- Sailboat -->
+  <polygon points="270,220 270,155 315,220" fill="#ffffff"/>
+  <path d="M250 225 L325 225 L312 240 L262 240 Z" fill="#0f172a"/>
+  <text x="28" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#006494">NHA TRANG • VỊNH BIỂN XANH</text>
+</svg>

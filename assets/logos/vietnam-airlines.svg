@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" width="180" height="60">
+  <rect width="180" height="60" rx="8" fill="#ffffff"/>
+  <g transform="translate(12, 12)">
+    <circle cx="18" cy="18" r="16" fill="#006494"/>
+    <path d="M18 6 C21 12, 26 16, 29 18 C24 20, 20 24, 18 30 C16 24, 12 20, 7 18 C10 16, 15 12, 18 6 Z" fill="#f59e0b"/>
+    <circle cx="18" cy="18" r="3" fill="#ffffff"/>
+  </g>
+  <text x="54" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#006494">VIETNAM</text>
+  <text x="54" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#d97706" letter-spacing="1.2">AIRLINES</text>
+</svg>

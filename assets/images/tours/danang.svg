@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="65%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="sea1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#006494"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky1)"/>
+  <circle cx="480" cy="85" r="38" fill="#fde047" opacity="0.9"/>
+  <path d="M0 245 Q120 155 240 210 T480 185 L600 220 L600 280 L0 280 Z" fill="#0f766e" opacity="0.55"/>
+  <path d="M0 265 Q160 190 310 240 T600 230 L600 295 L0 295 Z" fill="#115e59"/>
+  <!-- Golden Bridge arch -->
+  <path d="M110 248 Q300 175 490 248" stroke="#f59e0b" stroke-width="10" fill="none"/>
+  <path d="M110 253 Q300 180 490 253" stroke="#fde68a" stroke-width="3" fill="none"/>
+  <!-- Hands supporting -->
+  <path d="M210 275 Q225 215 242 208 L255 275 Z" fill="#cbd5e1"/>
+  <path d="M350 275 L362 208 Q378 215 390 275 Z" fill="#94a3b8"/>
+  <rect y="280" width="600" height="120" fill="url(#sea1)"/>
+  <path d="M60 325 Q180 315 300 325 T540 325" stroke="#ffffff" stroke-width="2" opacity="0.35" fill="none"/>
+  <path d="M100 355 Q240 345 380 355 T580 355" stroke="#ffffff" stroke-width="2" opacity="0.25" fill="none"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.9">ĐÀ NẴNG • BÀ NÀ HILLS • HỘI AN</text>
+</svg>

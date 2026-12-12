@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky4)"/>
+  <path d="M0 240 Q150 165 310 215 T600 195 L600 400 L0 400 Z" fill="#047857"/>
+  <path d="M0 275 Q190 220 380 265 T600 245 L600 400 L0 400 Z" fill="#065f46"/>
+  <!-- Lake -->
+  <ellipse cx="340" cy="315" rx="220" ry="38" fill="#0284c7" opacity="0.85"/>
+  <!-- Pine trees -->
+  <polygon points="75,200 50,275 100,275" fill="#064e3b"/>
+  <polygon points="115,180 85,275 145,275" fill="#047857"/>
+  <polygon points="520,185 490,270 550,270" fill="#064e3b"/>
+  <!-- Cherry blossoms dots -->
+  <circle cx="170" cy="260" r="14" fill="#f472b6" opacity="0.85"/>
+  <circle cx="188" cy="252" r="11" fill="#fbcfe8" opacity="0.9"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.92">ĐÀ LẠT • THÀNH PHỐ NGÀN HOA</text>
+</svg>

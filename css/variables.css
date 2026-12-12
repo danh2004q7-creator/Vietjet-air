@@ -1,0 +1,48 @@
+:root {
+  /* Brand & Accent Colors */
+  --color-primary: #006494;
+  --color-primary-hover: #004e75;
+  --color-primary-light: #e6f2f8;
+  --color-primary-soft: #f0f8fc;
+  --color-secondary: #0582ca;
+  --color-accent: #f59e0b;
+  --color-accent-light: #fef3c7;
+
+  /* Light Background & Surfaces */
+  --color-bg-page: #ffffff;
+  --color-bg-subtle: #f8fafc;
+  --color-surface: #ffffff;
+
+  /* Typography Colors */
+  --color-text-main: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-light: #64748b;
+
+  /* Borders & States */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-success: #10b981;
+  --color-success-light: #d1fae5;
+  --color-danger: #ef4444;
+  --color-danger-light: #fee2e2;
+
+  /* Typography */
+  --font-sans: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 16px rgba(0, 100, 148, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 100, 148, 0.14);
+
+  /* Layout */
+  --container-max: 1240px;
+  --header-height: 72px;
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.25s ease;
+}

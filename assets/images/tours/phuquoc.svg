@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="260" fill="url(#sky2)"/>
+  <circle cx="300" cy="210" r="56" fill="#fef08a"/>
+  <rect y="255" width="600" height="145" fill="url(#sea2)"/>
+  <ellipse cx="300" cy="265" rx="90" ry="8" fill="#fde047" opacity="0.7"/>
+  <ellipse cx="300" cy="285" rx="65" ry="6" fill="#fb923c" opacity="0.6"/>
+  <path d="M0 255 Q95 215 180 255 Z" fill="#1e293b"/>
+  <!-- Palm tree -->
+  <path d="M75 340 Q88 230 118 165" stroke="#0f172a" stroke-width="10" fill="none"/>
+  <path d="M118 165 Q80 140 50 165 M118 165 Q140 130 175 155 M118 165 Q150 165 168 195 M118 165 Q80 170 65 198" stroke="#0f172a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.92">PHÚ QUỐC • ĐẢO NGỌC</text>
+</svg>

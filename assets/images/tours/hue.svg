@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="270" fill="url(#sky9)"/>
+  <circle cx="150" cy="145" r="40" fill="#fef08a"/>
+  <!-- Imperial Citadel gate silhouette -->
+  <rect x="200" y="210" width="200" height="60" fill="#451a03"/>
+  <polygon points="180,210 300,165 420,210" fill="#78350f"/>
+  <rect x="265" y="180" width="70" height="30" fill="#92400e"/>
+  <polygon points="250,180 300,145 350,180" fill="#b45309"/>
+  <!-- Perfume river -->
+  <rect y="270" width="600" height="130" fill="#006494"/>
+  <path d="M90 315 H220 M310 340 H490" stroke="#fde68a" stroke-width="3" opacity="0.55"/>
+  <text x="28" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" opacity="0.92">CỐ ĐÔ HUẾ • SÔNG HƯƠNG</text>
+</svg>
