@@ -1,0 +1,6 @@
+# Không đẩy file chứa mật khẩu DB lên GitHub
+supabase/supabase.txt
+
+# Python cache
+__pycache__/
+*.pyc
