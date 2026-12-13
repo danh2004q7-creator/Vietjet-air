@@ -7,8 +7,10 @@
     VNA.components.renderFooter();
 
     var id = VNA.url.getParam("id");
-    currentTour = VNA.getTourById(id) || VNA.TOURS[0];
-    renderDetail();
+    VNA.api.ready().then(function () {
+      currentTour = VNA.getTourById(id) || VNA.TOURS[0];
+      renderDetail();
+    });
   });
 
   function renderDetail() {

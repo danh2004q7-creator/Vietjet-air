@@ -14,11 +14,13 @@
     VNA.components.renderNavbar("flights");
     VNA.components.renderFooter();
 
-    populateRouteSelects();
-    populateAirlinesFilter();
-    hydrateStateFromUrl();
-    bindEvents();
-    applyAndRender();
+    VNA.api.ready().then(function () {
+      populateRouteSelects();
+      populateAirlinesFilter();
+      hydrateStateFromUrl();
+      bindEvents();
+      applyAndRender();
+    });
   });
 
   function populateRouteSelects() {

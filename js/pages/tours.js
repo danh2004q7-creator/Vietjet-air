@@ -11,18 +11,20 @@
     VNA.components.renderFooter();
 
     state.highlightId = VNA.url.getParam("highlight");
-    populateAirlinesFilter();
-    bindEvents();
-    applyAndRender();
+    VNA.api.ready().then(function () {
+      populateAirlinesFilter();
+      bindEvents();
+      applyAndRender();
 
-    if (state.highlightId) {
-      var highlighted = document.querySelector('.tour-card[data-tour-id="' + state.highlightId + '"]');
-      if (highlighted) {
-        setTimeout(function () {
-          highlighted.scrollIntoView({ behavior: "smooth", block: "center" });
-        }, 120);
+      if (state.highlightId) {
+        var highlighted = document.querySelector('.tour-card[data-tour-id="' + state.highlightId + '"]');
+        if (highlighted) {
+          setTimeout(function () {
+            highlighted.scrollIntoView({ behavior: "smooth", block: "center" });
+          }, 120);
+        }
       }
-    }
+    });
   });
 
   function populateAirlinesFilter() {

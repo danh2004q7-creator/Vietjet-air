@@ -13,8 +13,10 @@
       selectedCabin = cabinParam;
     }
 
-    currentFlight = VNA.getFlightById(id) || VNA.FLIGHTS[0];
-    renderDetail();
+    VNA.api.ready().then(function () {
+      currentFlight = VNA.getFlightById(id) || VNA.FLIGHTS[0];
+      renderDetail();
+    });
   });
 
   function renderDetail() {
