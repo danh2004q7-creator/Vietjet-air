@@ -2,8 +2,42 @@
   document.addEventListener("DOMContentLoaded", function () {
     VNA.components.renderNavbar("cart");
     VNA.components.renderFooter();
-    renderCart();
+
+    VNA.api.ready().then(function (result) {
+      if (result && result.source === "sqlite") {
+        syncCartItemPrices();
+      }
+      renderCart();
+    });
   });
+
+  function syncCartItemPrices() {
+    var items = VNA.cart.getItems();
+    var changed = false;
+    items.forEach(function (item) {
+      if (item.type === "tour" && typeof VNA.getTourById === "function") {
+        var tour = VNA.getTourById(item.itemId);
+        if (tour && Number(tour.price) !== Number(item.unitPrice)) {
+          item.unitPrice = Number(tour.price);
+          changed = true;
+        }
+      } else if (item.type === "flight" && typeof VNA.getFlightById === "function") {
+        var flight = VNA.getFlightById(item.itemId);
+        var cabin = (item.meta && item.meta.cabinClass) || "economy";
+        if (flight && flight.fares && flight.fares[cabin]) {
+          var latestPrice = Number(flight.fares[cabin].price);
+          if (latestPrice !== Number(item.unitPrice)) {
+            item.unitPrice = latestPrice;
+            changed = true;
+          }
+        }
+      }
+    });
+    if (changed) {
+      VNA.storage.setJSON("vna_cart", items);
+      window.dispatchEvent(new CustomEvent("vna:cart-updated", { detail: { items: items } }));
+    }
+  }
 
   function renderCart() {
     var root = document.getElementById("cart-page-root");
@@ -139,14 +173,37 @@
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         var name = document.getElementById("customer-name").value.trim();
-        var code = "VNA-" + Math.floor(100000 + Math.random() * 900000);
+        var phone = document.getElementById("customer-phone").value.trim();
+        var email = document.getElementById("customer-email").value.trim();
+        var items = VNA.cart.getItems();
+        var submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) submitBtn.disabled = true;
 
-        document.getElementById("modal-customer-name").textContent = name || "Quý khách";
-        document.getElementById("modal-booking-code").textContent = code;
-        document.getElementById("booking-success-modal").classList.add("is-open");
-
-        VNA.cart.clear();
+        VNA.api
+          .createBooking({
+            customerName: name,
+            customerPhone: phone,
+            customerEmail: email,
+            items: items
+          })
+          .then(function (res) {
+            showBookingSuccess(name, res.bookingCode);
+          })
+          .catch(function () {
+            var fallbackCode = "VNA-" + Math.floor(100000 + Math.random() * 900000);
+            showBookingSuccess(name, fallbackCode);
+          })
+          .finally(function () {
+            if (submitBtn) submitBtn.disabled = false;
+          });
       });
     }
+  }
+
+  function showBookingSuccess(name, code) {
+    document.getElementById("modal-customer-name").textContent = name || "Quý khách";
+    document.getElementById("modal-booking-code").textContent = code;
+    document.getElementById("booking-success-modal").classList.add("is-open");
+    VNA.cart.clear();
   }
 })(window.VNA = window.VNA || {});

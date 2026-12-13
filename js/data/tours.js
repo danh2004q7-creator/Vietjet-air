@@ -15,7 +15,7 @@
       durationLabel: "4 Ngày 3 Đêm",
       daysCount: 4,
       nightsCount: 3,
-      price: 5490000,
+      price: 2220000,
       featured: true,
       services: ["Vé máy bay khứ hồi", "Khách sạn 4 sao", "Cáp treo Bà Nà", "Hướng dẫn viên", "Bữa ăn theo tour"],
       itinerary: [

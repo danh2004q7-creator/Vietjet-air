@@ -3,9 +3,11 @@
     VNA.components.renderNavbar("home");
     VNA.components.renderFooter();
 
-    initSearchForm();
-    renderFeaturedTours();
-    renderAirlinesGrid();
+    VNA.api.ready().then(function () {
+      initSearchForm();
+      renderFeaturedTours();
+      renderAirlinesGrid();
+    });
   });
 
   function initSearchForm() {
